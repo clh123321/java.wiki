@@ -149,4 +149,19 @@ public class MqTest {
         channel.close();
         connection.close();
     }
+
+
+    /**
+     * @return void
+     * @author caolh
+     * @description: MqTest
+     * @date:2018/3/15 16:35
+     * @Param
+     */
+    //@Scheduled(fixedDelay = 100000)
+    public void sub() throws Exception {
+        Channel channel= createChannel();
+        System.out.println(channel.messageCount("Qu_MpChejia_AdEffect"));
+        System.out.println(channel.consumerCount("Qu_MpChejia_AdEffect"));
+    }
 }
