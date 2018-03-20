@@ -62,6 +62,7 @@ public class MqTest {
      * @param 
      * @return void
      */
+    
     @Scheduled(fixedDelay = 1000)
     public void roducer () throws Exception {
         Channel channel = createChannel();
@@ -83,6 +84,7 @@ public class MqTest {
      * @param 
      * @return void
      */
+    
     @Scheduled(fixedDelay = 1000)
     public void customer () throws Exception {
         Channel channel = createChannel();
@@ -110,6 +112,7 @@ public class MqTest {
      * @return void
      */
     //@Scheduled(fixedDelay = 1000)
+    
     public void customer2 () throws Exception {
         Channel channel = createChannel();
         String qu_name = "Qu_MpChejia_AdEffect_2";
