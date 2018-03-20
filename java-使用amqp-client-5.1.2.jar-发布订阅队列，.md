@@ -1,12 +1,17 @@
 package com.example.demo.mq;
 
 import com.rabbitmq.client.*;
+
 import org.springframework.scheduling.annotation.Scheduled;
+
 import org.springframework.stereotype.Component;
 
 import java.io.IOException;
+
 import java.util.Date;
+
 import java.util.concurrent.ExecutorService;
+
 import java.util.concurrent.Executors;
 
 /**
