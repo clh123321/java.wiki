@@ -19,18 +19,23 @@ import java.util.concurrent.Executors;
  * @description: MqTest
  * @date: 2018/3/15 16:15
  */
+
 @Component
 public class MqTest {
     //创建连接工厂
+
     private static ConnectionFactory factory = null;
     //创建一个新的连接
+
     private static Connection connection = null;
     //创建一个通道
+
     private static Channel channel = null;
 
     private static Channel createChannel() throws Exception {
         System.out.println(new Date());
         //创建连接工厂
+
         if (factory == null) {
             factory = new ConnectionFactory();
             //设置RabbitMQ相关信息
@@ -72,6 +77,7 @@ public class MqTest {
     public void roducer () throws Exception {
         Channel channel = createChannel();
         //  声明一个队列        channel.queueDeclare(QUEUE_NAME, false, false, false, null);
+
         String message = "Hello RabbitMQ";
         /*
         注1：queueDeclare第一个参数表示队列名称、第二个参数为是否持久化（true表示是，队列将在服务器重启时生存）、第三个参数为是否是独占队列（创建者可以使用的私有队列，断开后自动删除）、第四个参数为当所有消费者客户端连接断开时是否自动删除队列、第五个参数为队列的其他参数
